@@ -1,4 +1,3 @@
-## Protractor JS - e2e testing framework
 
 This week I started exploring the Protractor JS. Protractor is an end-to-end test framework for AngularJS applications. But we can use it for non-angular application too.
 
